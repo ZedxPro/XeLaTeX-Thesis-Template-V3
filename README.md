@@ -1,44 +1,44 @@
-# 🎓 Elegant & Modern Thesis Template
+# 🏛️ The Sovereign Thesis Template
 
 <div align="center">
 
-<img src="Thesis_Tamplate.jpg" alt="Thesis Template Preview" width="100%" />
-
-<br/><br/>
-
 ![Engine](https://img.shields.io/badge/Engine-XeLaTeX-8E44AD?style=for-the-badge&logo=latex&logoColor=white)
-![Build](https://img.shields.io/badge/Build-Passing-27AE60?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+![Layout](https://img.shields.io/badge/Layout-Two--Sides-D35400?style=for-the-badge)
+![Typography](https://img.shields.io/badge/Typography-Classic__Elegant-27AE60?style=for-the-badge)
+![Design](https://img.shields.io/badge/Design-Premium__Academic-2C3E50?style=for-the-badge)
 
 </div>
 
-A clean, high-performance **XeLaTeX** template tailored for Master's and Ph.D. dissertations. Designed with focus on typography, modern page layouts, and clean code structure.
+An academic masterpiece deserves more than just standard margins and generic layouts. **The Sovereign** is a premium, professionally engineered XeLaTeX template crafted specifically for rigorous academic research, dissertations, and high-end book printing. 
+
+Built on a timeless, symmetric **Two-Sides** layout, this template revives the golden ratio of classic book-binding while embracing modern typesetting power.
 
 ---
 
-## ✨ Key Highlights
+## 🎨 Design Philosophy & Features
 
-* **📖 Optimized Layout:** Pre-configured margins and clean single-sided layout ready for digital reading and printing.
-* **⚡ Modern Fonts:** Built to handle system OpenType/TrueType fonts seamlessly via `fontspec`.
-* **📁 Clean Project Structure:** Modular design separating chapters, bibliography, and custom packages for easy navigation.
-* **📚 Citation Ready:** Integrated with `biblatex` and `biber` for effortless reference management.
-
----
-
-## 🛠️ Requirements & Setup
-
-> [!IMPORTANT]
-> This template requires **XeLaTeX** to compile properly. Standard `pdfLaTeX` is not supported.
-
-### Recommended Environment:
-* **TeX Distribution:** TeX Live / MikTeX / Overleaf (XeLaTeX engine)
-* **Bibliography Backend:** `biber`
+* **📜 The Golden Ratio Layout:** Perfectly calculated asymmetric margins on single pages that seamlessly align into a gorgeous, balanced spread when printed and bound (Two-Sides).
+* **🔤 Typographical Excellence via XeLaTeX:** Zero limitations on fonts. It is pre-configured to leverage advanced OpenType system fonts, ligatures, and pristine micro-typography.
+* **🖋️ Academic Sophistication:** From running headers that adapt dynamically to chapters, to meticulously spaced footnotes, every element is designed to minimize visual clutter and maximize readability.
+* **🧩 Modular Architecture:** No monolithic code. Your front matter, chapters, and bibliography are cleanly separated for an effortless writing experience.
 
 ---
 
-## ⚡ Quick Compilation
+## 📦 System Requirements
 
-To build the complete document with all citations and references, run:
+> [!WARNING]
+> Because this template heavily relies on native system font loading and advanced modern packages, compiling it with standard `pdfLaTeX` will fail. You **must** use the **XeLaTeX** engine.
+
+### Recommended Toolchain:
+* **`xelatex`** — Core compiler for modern font mapping and rendering.
+* **`biber`** — Next-generation bibliography processor for flawless citation management via `biblatex`.
+* **`latexmk`** — Highly recommended to automate multiple compilation passes (Table of Contents, Cross-references, and Citations).
+
+---
+
+## 🚀 Quick Start Guide
+
+To compile your thesis with its full index, glossary, and bibliography layout, simply run this command in your terminal:
 
 ```bash
 latexmk -xelatex main.tex
